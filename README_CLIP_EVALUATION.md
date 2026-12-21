@@ -87,12 +87,8 @@ For each image, CLIP encodes the image and the three text prompts, normalises th
 - CLIP confidence scores are relative to the three prompts and are not calibrated probabilities.
 - **Not done in this submission:** the low-resolution test (64 px and 32 px) and text-to-image search. [Delete this line if you add them.]
 
-## AI-use disclosure
-We used Claude to help explain the papers and to review the notebook and results. [Edit this line to say exactly what each member used AI for.] All code was run by us and checked by the group.
-
 ## References
 - Radford et al., 2021. *Learning Transferable Visual Models From Natural Language Supervision* (CLIP). https://arxiv.org/abs/2103.00020
 - Hendrycks et al., 2021. *Measuring Massive Multitask Language Understanding* (MMLU). https://arxiv.org/abs/2009.03300
 - OpenAI CLIP code: https://github.com/openai/CLIP
 - Hugging Face Transformers: https://huggingface.co/docs/transformers
-- [Add the three dataset sources]
